@@ -1,0 +1,32 @@
+# Ignore everything by default in this local workspace folder
+*
+
+# Allow repository metadata & documentation
+!.gitignore
+!README.md
+!requirements.txt
+
+# Allow anonymized public report & QGIS project
+!Surface_Water_Mapping_NDWI_Report.pdf
+!isa_2026.qgz
+!krishna_vijayawada.qml
+
+# Allow structured assets (scripts, data, 300 DPI maps & charts)
+!p1_assets/
+!p1_assets/data/
+!p1_assets/data/*
+!p1_assets/figures/
+!p1_assets/figures/*
+!p1_assets/scripts/
+!p1_assets/scripts/*
+
+# Explicitly exclude local Python environments, bytecode, personal crests, and Word files
+p1_assets/.venv/
+p1_assets/.venv/**
+**/__pycache__/
+*.pyc
+*.docx
+*.tmp
+*.aux.xml
+p1_assets/figures/isa_logo.png
+p1_assets/figures/isa_crest.png

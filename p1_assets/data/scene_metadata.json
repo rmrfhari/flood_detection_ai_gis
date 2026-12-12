@@ -1,0 +1,30 @@
+{
+  "scene_id": "S2B_44QMD_20260208_0_L2A",
+  "collection": "sentinel-2-l2a",
+  "datetime": "2026-02-08T05:14:09.179000Z",
+  "platform": "sentinel-2b",
+  "cloud_cover_pct": 0.001426,
+  "mgrs_tile": "44QMD",
+  "sun_elevation": 50.2006356272573,
+  "sun_azimuth": 141.410101295046,
+  "aoi_wgs84_bbox": [
+    80.52,
+    16.44,
+    80.7,
+    16.58
+  ],
+  "aoi_utm_bbox_32644": [
+    448750.0,
+    1817630.0,
+    468000.0,
+    1833160.0
+  ],
+  "aoi_area_km2": 298.9525,
+  "assets_href": {
+    "blue_B02": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/Q/MD/2026/2/S2B_44QMD_20260208_0_L2A/B02.tif",
+    "green_B03": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/Q/MD/2026/2/S2B_44QMD_20260208_0_L2A/B03.tif",
+    "red_B04": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/Q/MD/2026/2/S2B_44QMD_20260208_0_L2A/B04.tif",
+    "nir_B08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/Q/MD/2026/2/S2B_44QMD_20260208_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/Q/MD/2026/2/S2B_44QMD_20260208_0_L2A/SCL.tif"
+  }
+}
